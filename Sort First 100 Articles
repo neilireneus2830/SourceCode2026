@@ -1,0 +1,18 @@
+Detailed explanation
+  From Playwright’s Node API, import the chromium launcher
+  Then, create an Asynchronous function to execute via index.js
+Navigating to Hacker News
+  Navigate to the Hacker News page
+Selecting the first 100 articles
+  Retrieve the First 100 articles
+Extracting timestamps for the first 100
+  Get the details of each article
+  Articles are sorted
+Converting timestamps into comparable numbers
+  Convert the timestamps as required
+This is the normalization step—turning human-readable text into numbers.
+  And compare them numerically
+Validating sorted newest → oldest
+  And validate them from newest to oldest
+Success message and cleanup
+  The first 100 articles are sorted newest → oldest.
